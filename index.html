@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMB Universitas Cendekia Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">UCN</div>
+    <h2>Universitas Cendekia Nusantara</h2>
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#prodi">Program Studi</a>
+        <a href="#pendaftaran">Pendaftaran</a>
+    </nav>
+</header>
+
+<section class="hero" id="beranda">
+    <div>
+        <h1>Raih Masa Depan Gemilang Bersama Kami</h1>
+        <p>Wujudkan impian dan kembangkan potensimu
+        melalui pendidikan berkualitas.</p>
+        <a href="#pendaftaran" class="tombol">Daftar Sekarang</a>
+    </div>
+</section>
+
+<section id="profil">
+    <h2>Tentang Kampus</h2>
+    <p>Universitas Cendekia Nusantara merupakan kampus
+    yang berkomitmen menciptakan generasi unggul,
+    kreatif, inovatif, dan berprestasi.</p>
+</section>
+
+<section id="prodi">
+    <h2>Program Studi</h2>
+    <div class="kartu-container">
+        <div class="kartu">
+            <h3>Teknik Informatika</h3>
+            <p>Mempelajari teknologi dan pengembangan perangkat lunak.</p>
+        </div>
+        <div class="kartu">
+            <h3>Sistem Informasi</h3>
+            <p>Mempelajari teknologi informasi dan bisnis.</p>
+        </div>
+        <div class="kartu">
+            <h3>Manajemen</h3>
+            <p>Mempelajari pengelolaan organisasi dan bisnis.</p>
+        </div>
+    </div>
+</section>
+
+<section id="pendaftaran">
+    <h2>Formulir Pendaftaran</h2>
+    <form id="formDaftar">
+        <input type="text" id="nama" placeholder="Nama Lengkap" required>
+        <input type="email" id="email" placeholder="Alamat Email" required>
+        <input type="tel" id="telepon" placeholder="Nomor Telepon" required>
+        <select id="jurusan" required>
+            <option value="">Pilih Program Studi</option>
+            <option>Teknik Informatika</option>
+            <option>Sistem Informasi</option>
+            <option>Manajemen</option>
+        </select>
+        <button type="submit">Kirim Pendaftaran</button>
+    </form>
+    <p id="pesan"></p>
+</section>
+
+<footer>
+    <p>© 2026 Universitas Cendekia Nusantara</p>
+    <p>Website Proyek Tugas Akhir Desain Web</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
